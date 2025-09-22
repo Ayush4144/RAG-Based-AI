@@ -1,0 +1,7 @@
+For the topic "how to add scroll bar", let me check which video covers this topic.
+
+The course content includes a section on CSS Overflow Property where adding a scrollbar is discussed. It's covered in Video 26, and it starts at around 457 seconds into the video. 
+
+In that part of the video, you'll learn how to add scroll bars using the CSS overflow property. The instructor explains why we need to put scroll bars here, how to see them, what they do, and more! You can find it by going straight to Video 26 at around 457 seconds.
+
+If this is the information you're looking for, let me know if I can assist further.

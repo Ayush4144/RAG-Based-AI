@@ -1,0 +1,1580 @@
+{
+  "chunks": [
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 0.0,
+      "end": 2.0,
+      "text": " Guys, I read the CSS Box model there."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 2.0,
+      "end": 6.0,
+      "text": " We saw that if any element is less and the content is more,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 6.0,
+      "end": 8.0,
+      "text": " then the items in it overflows."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 8.0,
+      "end": 12.0,
+      "text": " We can manage this kind of overflow by using the CSS overflow property."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 12.0,
+      "end": 17.0,
+      "text": " We can bring the scroll bar in CSS horizontally and vertically."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 17.0,
+      "end": 19.0,
+      "text": " We will learn these things in this video."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 19.0,
+      "end": 21.0,
+      "text": " We will also do its practical use in the upcoming projects."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 21.0,
+      "end": 25.0,
+      "text": " I will go and keep you all high energy in the comment section."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 25.0,
+      "end": 27.0,
+      "text": " Do watch the Sigma batch too."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 27.0,
+      "end": 30.0,
+      "text": " Let's roll the intro in the computer screen."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 38.0,
+      "end": 40.0,
+      "text": " So guys, I have already matched my computer screen."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 40.0,
+      "end": 44.0,
+      "text": " As you can see, the first thing I am going to do here is a new folder."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 44.0,
+      "end": 46.0,
+      "text": " I am going to name it video 26."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 46.0,
+      "end": 49.0,
+      "text": " And today's video is about our overflow property."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 49.0,
+      "end": 51.0,
+      "text": " What is this overflow property?"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 51.0,
+      "end": 53.0,
+      "text": " Look, you have a box."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 53.0,
+      "end": 55.0,
+      "text": " You have put an item in that box."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 55.0,
+      "end": 57.0,
+      "text": " Because it is bigger than the box."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 57.0,
+      "end": 59.0,
+      "text": " What will you do? Overflow will do."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 59.0,
+      "end": 62.0,
+      "text": " Now, how do you want to overflow in this way?"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 62.0,
+      "end": 64.0,
+      "text": " This is on you."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 64.0,
+      "end": 66.0,
+      "text": " You know, I have this box."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 66.0,
+      "end": 72.0,
+      "text": " It says, I am a good boy and I love to write Lorem 45."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 72.0,
+      "end": 74.0,
+      "text": " You know, I wrote this."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 74.0,
+      "end": 76.0,
+      "text": " Obviously, you have written something good."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 76.0,
+      "end": 78.0,
+      "text": " Your content will try some meaningful content in the box."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 78.0,
+      "end": 81.0,
+      "text": " And here you are doing it right."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 81.0,
+      "end": 82.0,
+      "text": " And you are putting a style tag."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 82.0,
+      "end": 84.0,
+      "text": " I will write CSS in the dot box."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 84.0,
+      "end": 86.0,
+      "text": " And I will tell you what CSS will be."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 86.0,
+      "end": 88.0,
+      "text": " First, I will give it a width."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 88.0,
+      "end": 90.0,
+      "text": " Let me give it a width of 40 BW."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 90.0,
+      "end": 93.0,
+      "text": " Okay, its viewport width is 40% width."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 93.0,
+      "end": 96.0,
+      "text": " And I will give it a height of 40 VH."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 96.0,
+      "end": 99.0,
+      "text": " Okay, its 40% of the viewport height is height."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 99.0,
+      "end": 102.0,
+      "text": " Okay, now I will give it a border."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 102.0,
+      "end": 104.0,
+      "text": " That will be 2 pixels, so it is black."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 104.0,
+      "end": 106.0,
+      "text": " And you can see the preview here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 106.0,
+      "end": 108.0,
+      "text": " How it looks."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 108.0,
+      "end": 109.0,
+      "text": " Obviously, I will show you in the browser."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 109.0,
+      "end": 111.0,
+      "text": " Hey, this is not overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 111.0,
+      "end": 113.0,
+      "text": " So, what will I do to overflow it?"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 113.0,
+      "end": 115.0,
+      "text": " I will give it a width of 10 VH, 10 VW."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 115.0,
+      "end": 117.0,
+      "text": " I will give it a width of 10 BW."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 117.0,
+      "end": 119.0,
+      "text": " Now, if I give it a width of 10 BW,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 119.0,
+      "end": 121.0,
+      "text": " then obviously it will overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 121.0,
+      "end": 123.0,
+      "text": " Or if I give it a width of 30 BW,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 123.0,
+      "end": 125.0,
+      "text": " then it will overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 125.0,
+      "end": 127.0,
+      "text": " Now, because it is overflowing,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 127.0,
+      "end": 129.0,
+      "text": " what will I do?"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 129.0,
+      "end": 131.0,
+      "text": " I will try to fix it."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 131.0,
+      "end": 133.0,
+      "text": " So, how can it be fixed?"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 133.0,
+      "end": 135.0,
+      "text": " See, it can be fixed in two ways."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 135.0,
+      "end": 137.0,
+      "text": " The first way to fix it is"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 137.0,
+      "end": 139.0,
+      "text": " that I will use the overflow property here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 139.0,
+      "end": 141.0,
+      "text": " Say something like this, overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 141.0,
+      "end": 143.0,
+      "text": " If I make it overflow scroll,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 143.0,
+      "end": 145.0,
+      "text": " then it will come here a horizontal scroll bar."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 145.0,
+      "end": 147.0,
+      "text": " And the thing that is overflowing from this box,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 147.0,
+      "end": 149.0,
+      "text": " it will not overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 149.0,
+      "end": 151.0,
+      "text": " And obviously, it will come here too."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 151.0,
+      "end": 153.0,
+      "text": " And you can see that your work is done."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 153.0,
+      "end": 155.0,
+      "text": " So, to put such a scroll bar,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 155.0,
+      "end": 157.0,
+      "text": " you can use overflow scroll."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 157.0,
+      "end": 159.0,
+      "text": " Now, there are many properties related to overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 159.0,
+      "end": 161.0,
+      "text": " For example, if you auto overflow here,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 161.0,
+      "end": 163.0,
+      "text": " I can auto overflow here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 163.0,
+      "end": 165.0,
+      "text": " And if you auto overflow here,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 165.0,
+      "end": 167.0,
+      "text": " then it will be that if you overflow,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 167.0,
+      "end": 169.0,
+      "text": " then you will get to see this scroll bar."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 169.0,
+      "end": 171.0,
+      "text": " And if you don't overflow,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 171.0,
+      "end": 173.0,
+      "text": " then you won't get to see this scroll bar."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 173.0,
+      "end": 175.0,
+      "text": " For example, if its viewport width"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 175.0,
+      "end": 177.0,
+      "text": " is this much and its viewport height is this much,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 177.0,
+      "end": 179.0,
+      "text": " then there is no chance of overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 179.0,
+      "end": 181.0,
+      "text": " So, by overflowing auto,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 181.0,
+      "end": 183.0,
+      "text": " overflow auto says that"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 183.0,
+      "end": 185.0,
+      "text": " if you overflowing, then show this scroll bar."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 185.0,
+      "end": 187.0,
+      "text": " And if you are not overflowing,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 187.0,
+      "end": 189.0,
+      "text": " then you don't need to show the scroll bar."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 189.0,
+      "end": 191.0,
+      "text": " Let the element be normal."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 191.0,
+      "end": 193.0,
+      "text": " This is our overflow auto."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 193.0,
+      "end": 195.0,
+      "text": " And if I say overflow scroll,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 195.0,
+      "end": 197.0,
+      "text": " then even if everything is fine here,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 197.0,
+      "end": 199.0,
+      "text": " then what will happen here?"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 199.0,
+      "end": 201.0,
+      "text": " You will get to see this scroll bar."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 201.0,
+      "end": 203.0,
+      "text": " You will get to see this scroll bar."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 203.0,
+      "end": 205.0,
+      "text": " That's why it is a good idea to put scroll bar."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 205.0,
+      "end": 207.0,
+      "text": " So, I hope you understood this."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 207.0,
+      "end": 209.0,
+      "text": " Why do you have to put scroll bar here?"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 209.0,
+      "end": 211.0,
+      "text": " Now, if I have no-wrapped its white space here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 211.0,
+      "end": 213.0,
+      "text": " If I write here in my code,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 213.0,
+      "end": 215.0,
+      "text": " I will do white space no-wrap."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 215.0,
+      "end": 217.0,
+      "text": " So, what will happen if I do no-wrap?"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 217.0,
+      "end": 219.0,
+      "text": " If I do no-wrap,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 219.0,
+      "end": 221.0,
+      "text": " horizontally,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 221.0,
+      "end": 223.0,
+      "text": " it will take the whole space."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 223.0,
+      "end": 225.0,
+      "text": " And vertically,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 225.0,
+      "end": 227.0,
+      "text": " it will not drop text."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 227.0,
+      "end": 229.0,
+      "text": " And if I do this,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 229.0,
+      "end": 231.0,
+      "text": " and I will do one more thing here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 231.0,
+      "end": 233.0,
+      "text": " Let me try to do it a little bit."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 233.0,
+      "end": 235.0,
+      "text": " If I do it a little bit, it will be this big."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 235.0,
+      "end": 237.0,
+      "text": " And you can see the scroll bar is increasing."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 237.0,
+      "end": 239.0,
+      "text": " So, when I do no-wrap,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 239.0,
+      "end": 241.0,
+      "text": " it means that the text doesn't drop down."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 241.0,
+      "end": 243.0,
+      "text": " Now, if I put ellipses in overflow,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 243.0,
+      "end": 245.0,
+      "text": " I will show you here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 245.0,
+      "end": 247.0,
+      "text": " Ellipses."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 247.0,
+      "end": 249.0,
+      "text": " Then you will see"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 249.0,
+      "end": 251.0,
+      "text": " I have put ellipses in overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 251.0,
+      "end": 253.0,
+      "text": " So, after doing this,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 253.0,
+      "end": 255.0,
+      "text": " I can set it more."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 255.0,
+      "end": 257.0,
+      "text": " It is called text overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 257.0,
+      "end": 259.0,
+      "text": " And there is a value in it,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 259.0,
+      "end": 261.0,
+      "text": " so that it gets dots."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 261.0,
+      "end": 263.0,
+      "text": " So, white space,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 263.0,
+      "end": 265.0,
+      "text": " no-wrap and text overflow"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 265.0,
+      "end": 267.0,
+      "text": " is done by ellipses."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 267.0,
+      "end": 269.0,
+      "text": " I hope you understood."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 269.0,
+      "end": 271.0,
+      "text": " I will remove it once, and I will document it."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 271.0,
+      "end": 273.0,
+      "text": " And you understood."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 273.0,
+      "end": 275.0,
+      "text": " One thing to note here is that"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 275.0,
+      "end": 277.0,
+      "text": " it is not overflow, it is text overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 277.0,
+      "end": 279.0,
+      "text": " So, you have to remember this."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 279.0,
+      "end": 281.0,
+      "text": " That the overflow is different."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 281.0,
+      "end": 283.0,
+      "text": " So, that is why I am getting 3 dots here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 283.0,
+      "end": 285.0,
+      "text": " If I had hidden overflow,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 285.0,
+      "end": 287.0,
+      "text": " then I would have got 3 dots."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 287.0,
+      "end": 289.0,
+      "text": " And if I had scrolled overflow,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 289.0,
+      "end": 291.0,
+      "text": " then I would have got 3 dots here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 291.0,
+      "end": 293.0,
+      "text": " You can see."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 293.0,
+      "end": 295.0,
+      "text": " Because I have told text overflow,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 295.0,
+      "end": 297.0,
+      "text": " that you can ellipses it here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 297.0,
+      "end": 299.0,
+      "text": " And if I remove ellipses from here,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 299.0,
+      "end": 301.0,
+      "text": " you can see here, it has come to the scroll bar."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 301.0,
+      "end": 303.0,
+      "text": " I hope this is clear to you."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 303.0,
+      "end": 305.0,
+      "text": " How can you use text overflow property?"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 305.0,
+      "end": 307.0,
+      "text": " After this, there is another value, overflow clip."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 307.0,
+      "end": 309.0,
+      "text": " You can use it."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 309.0,
+      "end": 311.0,
+      "text": " There is a lot of stuff here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 311.0,
+      "end": 313.0,
+      "text": " Overflow clip and overflow hidden."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 313.0,
+      "end": 315.0,
+      "text": " It is almost the same."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 315.0,
+      "end": 317.0,
+      "text": " The difference is that the clip"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 317.0,
+      "end": 319.0,
+      "text": " is programmatically scrolling."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 319.0,
+      "end": 321.0,
+      "text": " If you have put overflow clip,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 321.0,
+      "end": 323.0,
+      "text": " then you cannot scroll programmatically."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 323.0,
+      "end": 325.0,
+      "text": " Now, the overflow can be handled individually."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 325.0,
+      "end": 327.0,
+      "text": " Like, I will increase the text here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 327.0,
+      "end": 329.0,
+      "text": " And in fact,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 329.0,
+      "end": 331.0,
+      "text": " I will do one thing here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 331.0,
+      "end": 333.0,
+      "text": " I will remove the white space that I had"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 333.0,
+      "end": 335.0,
+      "text": " in the white space."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 335.0,
+      "end": 337.0,
+      "text": " Because I want my content to look like this."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 337.0,
+      "end": 339.0,
+      "text": " And you can see that I have done overflow auto."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 339.0,
+      "end": 341.0,
+      "text": " I mean, I am not overflowing my content."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 341.0,
+      "end": 343.0,
+      "text": " To overflow,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 343.0,
+      "end": 345.0,
+      "text": " I will reduce the height of the clip."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 345.0,
+      "end": 347.0,
+      "text": " I will reduce the width of the clip."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 347.0,
+      "end": 349.0,
+      "text": " Or I will reduce the width of the clip to 30."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 349.0,
+      "end": 351.0,
+      "text": " So, this will overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 351.0,
+      "end": 353.0,
+      "text": " Now, I can control overflow X and overflow Y separately."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 353.0,
+      "end": 355.0,
+      "text": " So, I can say that"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 355.0,
+      "end": 357.0,
+      "text": " do overflow X to hidden."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 357.0,
+      "end": 359.0,
+      "text": " But if overflow does it in Y,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 359.0,
+      "end": 361.0,
+      "text": " then scroll it."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 361.0,
+      "end": 363.0,
+      "text": " So, I can put these properties individually."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 363.0,
+      "end": 365.0,
+      "text": " And individually,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 365.0,
+      "end": 367.0,
+      "text": " you can see that"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 367.0,
+      "end": 369.0,
+      "text": " if you do overflow X and overflow Y,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 369.0,
+      "end": 371.0,
+      "text": " I am hidden the overflow X"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 371.0,
+      "end": 373.0,
+      "text": " and I am scrolling the overflow Y."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 373.0,
+      "end": 375.0,
+      "text": " If I hidden the overflow Y,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 375.0,
+      "end": 377.0,
+      "text": " then this will hide."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 377.0,
+      "end": 379.0,
+      "text": " Whatever was there, it will hide."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 379.0,
+      "end": 381.0,
+      "text": " If I hide the overflow Y,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 381.0,
+      "end": 383.0,
+      "text": " then overflow X and overflow Y,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 383.0,
+      "end": 385.0,
+      "text": " can be written as overflow short-hand."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 385.0,
+      "end": 387.0,
+      "text": " If I write these three non-written,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 387.0,
+      "end": 389.0,
+      "text": " I will write something like this."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 389.0,
+      "end": 391.0,
+      "text": " That the overflow is"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 391.0,
+      "end": 393.0,
+      "text": " hidden in"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 393.0,
+      "end": 395.0,
+      "text": " X and"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 395.0,
+      "end": 397.0,
+      "text": " auto in Y."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 397.0,
+      "end": 399.0,
+      "text": " So, you can see here,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 399.0,
+      "end": 401.0,
+      "text": " that it is auto in Y and hidden in X."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 401.0,
+      "end": 403.0,
+      "text": " But if I reverse it,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 403.0,
+      "end": 405.0,
+      "text": " I say auto in Y"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 405.0,
+      "end": 407.0,
+      "text": " and hidden in X."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 407.0,
+      "end": 409.0,
+      "text": " Sorry, auto in X and hidden in Y."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 409.0,
+      "end": 411.0,
+      "text": " So, you can see here,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 411.0,
+      "end": 413.0,
+      "text": " that it is hidden in Y."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 413.0,
+      "end": 415.0,
+      "text": " So, auto in X and hidden in Y."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 415.0,
+      "end": 417.0,
+      "text": " So, the first one is X and the other one is Y."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 417.0,
+      "end": 419.0,
+      "text": " Now, many people will ask,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 419.0,
+      "end": 421.0,
+      "text": " how do I remember"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 421.0,
+      "end": 423.0,
+      "text": " the overflow Y?"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 423.0,
+      "end": 425.0,
+      "text": " So, you can do it while doing it."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 425.0,
+      "end": 427.0,
+      "text": " No need to remember anything."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 427.0,
+      "end": 429.0,
+      "text": " If you scroll here"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 429.0,
+      "end": 431.0,
+      "text": " and then hidden here,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 431.0,
+      "end": 433.0,
+      "text": " then you have scrolled the overflow X."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 433.0,
+      "end": 435.0,
+      "text": " You can see the scroll bar."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 435.0,
+      "end": 437.0,
+      "text": " And if you scroll here,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 437.0,
+      "end": 439.0,
+      "text": " then you can see the scroll bar here."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 439.0,
+      "end": 441.0,
+      "text": " I will recommend auto,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 441.0,
+      "end": 443.0,
+      "text": " that you use it more often."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 443.0,
+      "end": 445.0,
+      "text": " Because auto is used."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 445.0,
+      "end": 447.0,
+      "text": " If the need for the scroll bar is there,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 447.0,
+      "end": 449.0,
+      "text": " then it will put the scroll bar."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 449.0,
+      "end": 451.0,
+      "text": " It doesn't put it."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 451.0,
+      "end": 453.0,
+      "text": " I hope you understood."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 453.0,
+      "end": 455.0,
+      "text": " So, that was all about the scrolling and overflow."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 455.0,
+      "end": 457.0,
+      "text": " I hope you understood."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 457.0,
+      "end": 459.0,
+      "text": " How to add scroll bars."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 459.0,
+      "end": 461.0,
+      "text": " We will use it a lot when we will make"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 461.0,
+      "end": 463.0,
+      "text": " real-world websites."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 463.0,
+      "end": 465.0,
+      "text": " If you haven't access to the playlists of"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 465.0,
+      "end": 467.0,
+      "text": " Sigma and Alipant,"
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 467.0,
+      "end": 469.0,
+      "text": " then click on the bookmark."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 469.0,
+      "end": 471.0,
+      "text": " And click on save."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 471.0,
+      "end": 473.0,
+      "text": " And I am regularly updating the source code on GitHub."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 473.0,
+      "end": 475.0,
+      "text": " I hope you are getting it."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 475.0,
+      "end": 477.0,
+      "text": " Thank you so much for watching this video."
+    },
+    {
+      "number": "26",
+      "title": "CSS Overflow Property",
+      "start": 477.0,
+      "end": 479.0,
+      "text": " See you next time."
+    }
+  ],
+  "text": " Guys, I read the CSS Box model there. We saw that if any element is less and the content is more, then the items in it overflows. We can manage this kind of overflow by using the CSS overflow property. We can bring the scroll bar in CSS horizontally and vertically. We will learn these things in this video. We will also do its practical use in the upcoming projects. I will go and keep you all high energy in the comment section. Do watch the Sigma batch too. Let's roll the intro in the computer screen. So guys, I have already matched my computer screen. As you can see, the first thing I am going to do here is a new folder. I am going to name it video 26. And today's video is about our overflow property. What is this overflow property? Look, you have a box. You have put an item in that box. Because it is bigger than the box. What will you do? Overflow will do. Now, how do you want to overflow in this way? This is on you. You know, I have this box. It says, I am a good boy and I love to write Lorem 45. You know, I wrote this. Obviously, you have written something good. Your content will try some meaningful content in the box. And here you are doing it right. And you are putting a style tag. I will write CSS in the dot box. And I will tell you what CSS will be. First, I will give it a width. Let me give it a width of 40 BW. Okay, its viewport width is 40% width. And I will give it a height of 40 VH. Okay, its 40% of the viewport height is height. Okay, now I will give it a border. That will be 2 pixels, so it is black. And you can see the preview here. How it looks. Obviously, I will show you in the browser. Hey, this is not overflow. So, what will I do to overflow it? I will give it a width of 10 VH, 10 VW. I will give it a width of 10 BW. Now, if I give it a width of 10 BW, then obviously it will overflow. Or if I give it a width of 30 BW, then it will overflow. Now, because it is overflowing, what will I do? I will try to fix it. So, how can it be fixed? See, it can be fixed in two ways. The first way to fix it is that I will use the overflow property here. Say something like this, overflow. If I make it overflow scroll, then it will come here a horizontal scroll bar. And the thing that is overflowing from this box, it will not overflow. And obviously, it will come here too. And you can see that your work is done. So, to put such a scroll bar, you can use overflow scroll. Now, there are many properties related to overflow. For example, if you auto overflow here, I can auto overflow here. And if you auto overflow here, then it will be that if you overflow, then you will get to see this scroll bar. And if you don't overflow, then you won't get to see this scroll bar. For example, if its viewport width is this much and its viewport height is this much, then there is no chance of overflow. So, by overflowing auto, overflow auto says that if you overflowing, then show this scroll bar. And if you are not overflowing, then you don't need to show the scroll bar. Let the element be normal. This is our overflow auto. And if I say overflow scroll, then even if everything is fine here, then what will happen here? You will get to see this scroll bar. You will get to see this scroll bar. That's why it is a good idea to put scroll bar. So, I hope you understood this. Why do you have to put scroll bar here? Now, if I have no-wrapped its white space here. If I write here in my code, I will do white space no-wrap. So, what will happen if I do no-wrap? If I do no-wrap, horizontally, it will take the whole space. And vertically, it will not drop text. And if I do this, and I will do one more thing here. Let me try to do it a little bit. If I do it a little bit, it will be this big. And you can see the scroll bar is increasing. So, when I do no-wrap, it means that the text doesn't drop down. Now, if I put ellipses in overflow, I will show you here. Ellipses. Then you will see I have put ellipses in overflow. So, after doing this, I can set it more. It is called text overflow. And there is a value in it, so that it gets dots. So, white space, no-wrap and text overflow is done by ellipses. I hope you understood. I will remove it once, and I will document it. And you understood. One thing to note here is that it is not overflow, it is text overflow. So, you have to remember this. That the overflow is different. So, that is why I am getting 3 dots here. If I had hidden overflow, then I would have got 3 dots. And if I had scrolled overflow, then I would have got 3 dots here. You can see. Because I have told text overflow, that you can ellipses it here. And if I remove ellipses from here, you can see here, it has come to the scroll bar. I hope this is clear to you. How can you use text overflow property? After this, there is another value, overflow clip. You can use it. There is a lot of stuff here. Overflow clip and overflow hidden. It is almost the same. The difference is that the clip is programmatically scrolling. If you have put overflow clip, then you cannot scroll programmatically. Now, the overflow can be handled individually. Like, I will increase the text here. And in fact, I will do one thing here. I will remove the white space that I had in the white space. Because I want my content to look like this. And you can see that I have done overflow auto. I mean, I am not overflowing my content. To overflow, I will reduce the height of the clip. I will reduce the width of the clip. Or I will reduce the width of the clip to 30. So, this will overflow. Now, I can control overflow X and overflow Y separately. So, I can say that do overflow X to hidden. But if overflow does it in Y, then scroll it. So, I can put these properties individually. And individually, you can see that if you do overflow X and overflow Y, I am hidden the overflow X and I am scrolling the overflow Y. If I hidden the overflow Y, then this will hide. Whatever was there, it will hide. If I hide the overflow Y, then overflow X and overflow Y, can be written as overflow short-hand. If I write these three non-written, I will write something like this. That the overflow is hidden in X and auto in Y. So, you can see here, that it is auto in Y and hidden in X. But if I reverse it, I say auto in Y and hidden in X. Sorry, auto in X and hidden in Y. So, you can see here, that it is hidden in Y. So, auto in X and hidden in Y. So, the first one is X and the other one is Y. Now, many people will ask, how do I remember the overflow Y? So, you can do it while doing it. No need to remember anything. If you scroll here and then hidden here, then you have scrolled the overflow X. You can see the scroll bar. And if you scroll here, then you can see the scroll bar here. I will recommend auto, that you use it more often. Because auto is used. If the need for the scroll bar is there, then it will put the scroll bar. It doesn't put it. I hope you understood. So, that was all about the scrolling and overflow. I hope you understood. How to add scroll bars. We will use it a lot when we will make real-world websites. If you haven't access to the playlists of Sigma and Alipant, then click on the bookmark. And click on save. And I am regularly updating the source code on GitHub. I hope you are getting it. Thank you so much for watching this video. See you next time."
+}
